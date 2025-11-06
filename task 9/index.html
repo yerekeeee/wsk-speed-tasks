@@ -1,0 +1,43 @@
+<div class="clock">
+  <div class="hand hour-hand"></div>
+  <div class="hand min-hand"></div>
+  <div class="hand sec-hand"></div>
+</div>
+
+<style>
+  .clock {
+    width: 200px;
+    height: 200px;
+    border: 5px solid black;
+    border-radius: 50%;
+    position: relative;
+    margin: 50px auto;
+  }
+  .hand {
+    position: absolute;
+    bottom: 50%;
+    left: 50%;
+    background: black;
+    transform-origin: bottom;
+    transform: translateX(-50%) rotate(0deg);
+  }
+  .hour-hand {
+    width: 6px;
+    height: 60px;
+    background: #333;
+  }
+  .min-hand {
+    width: 4px;
+    height: 80px;
+    background: #555;
+  }
+  .sec-hand {
+    width: 2px;
+    height: 90px;
+    background: red;
+  }
+</style>
+
+<script>
+  // Решение
+</script>

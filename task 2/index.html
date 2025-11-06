@@ -1,0 +1,27 @@
+<button class="theme-toggle">Сменить тему</button>
+<div class="content">
+  <h1>Заголовок</h1>
+  <p>Какой-то текст для примера...</p>
+</div>
+
+<style>
+  :root {
+    --bg-color: #f0f0f0;
+    --text-color: #333;
+  }
+  
+  body.dark-mode {
+    --bg-color: #333;
+    --text-color: #f0f0f0;
+  }
+  
+  body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    transition: background-color 0.3s, color 0.3s;
+  }
+</style>
+
+<script>
+  // Решение
+</script>
